@@ -11,7 +11,9 @@ public class DataType_Ex {
 		
 		short age = 20;
 		System.out.println(age);
-		
-				
-
 	}
+}
+	
+
+
+
